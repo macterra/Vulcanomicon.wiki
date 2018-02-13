@@ -1,4 +1,11 @@
-prisoners dilemma 
+# prisoners dilemma 
+
+| payout       | value |
+|--------------|---|
+| R reward     | 2 |
+| P punishment | 1 |
+| T temptation | 3 |
+| S sucker     | 0 |
 
 |           | defect | cooperate |
 |-----------|--------|-----------|
@@ -11,10 +18,6 @@ empathy can vary between -1 and 1
 
 consider 1, .5, 0, -.5, -1
 
-R reward = 2
-P punishment = 1
-T temptation = 3
-S sucker = 0
 empathy=1
 defect
 cooperate
