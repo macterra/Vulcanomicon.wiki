@@ -1,5 +1,7 @@
 # prisoners dilemma 
 
+The prisoners' dilemma is a two-player game with four payouts: the reward if both players co-operate, the punishment if both defect, or the temptation and sucker if one defects and one co-operates respectively.
+
 | payout       | value |
 |--------------|---|
 | R reward     | 2 |
