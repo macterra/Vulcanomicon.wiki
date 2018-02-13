@@ -45,10 +45,12 @@ Let's consider 5 simple cases for the empathy factor: +1.0, +0.5, 0.0, -0.5, -1.
 | **defect**    | 1/1 =  0  | 3/0 = 3  |
 | **cooperate** | 0/3 = -3  | 2/2 = 0  |
 
+Notice that the indifference point for these payout values is empathy=0.5, the player gets the same score whether they cooperate or defect.
 
+```
 S + ET = P + EP
 ET - EP = P - S
 E(T - P) = P - S
 E = (P-S)/(T-P) = (1-0)/(3-1) = 0.5 = minimum empathy to cooperate
-
+```
 
