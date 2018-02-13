@@ -16,6 +16,8 @@ The dilemma is that no matter how what move the other player makes you are alway
 | **defect**    | 1/1    | 3/0       |
 | **cooperate** | 0/3    | 2/2       |
 
+## empathy, apathy, antipathy
+
 One possible way to resolve the dilemma is to add empathy to the game. In this version each player can value the other player's payout in addition to their own. Technically empathy can be modeled with a factor that varies between -1 and +1 which can be interpreted as a range between maximum antipathy (hatred) and maximum empathy (love). The product of the player's empathy factor and the other player's payout is added to the player's own payout to arrive at a final score. 
 
 Let's consider 5 simple cases for the empathy factor: +1.0, +0.5, 0.0, -0.5, -1.0. The middle case, 0, corresponds to maximum apathy and is identical to the classical prisoners' dilemma.
