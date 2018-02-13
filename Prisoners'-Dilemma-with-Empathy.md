@@ -9,6 +9,8 @@ The prisoners' dilemma is a two-player game with four payouts: the reward if bot
 | T temptation | 3 |
 | S sucker     | 0 |
 
+The dilemma is that no matter how what move the other player makes you are always better off by defecting. But if you both defect then you are both worse off than if you both co-operate.
+
 |           | defect | cooperate |
 |-----------|--------|-----------|
 | defect    | 1/1    | 3/0       |
