@@ -1,3 +1,3 @@
 ## game theory
 
-* [Prisoners' Dilemma With Empathy](../Prisoners'-Dilemma-with-Empathy)
+* [Prisoners' Dilemma With Empathy](Prisoners'-Dilemma-with-Empathy)
