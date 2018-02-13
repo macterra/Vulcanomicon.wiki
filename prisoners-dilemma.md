@@ -1,14 +1,9 @@
 prisoners dilemma 
 
-
-defect
-cooperate
-defect
-1/1
-3/0
-cooperate
-0/3
-2/2
+|           | defect | cooperate |
+|-----------|--------|-----------|
+| defect    | 1/1    | 3/0       |
+| cooperate | 0/3    | 2/2       |
 
 games where the players value the other player's score and assume the other player's do the same
 
